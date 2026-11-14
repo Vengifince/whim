@@ -1,13 +1,9 @@
-html {
-  height: 100%;
-  background-color: rgba(231,231,231);
-}
 .woodstock-99
 {margin: 50px auto;}
 
 .woodstock-99-base
 {margin: 50px auto;
- width: 450px;
+ width: 500px;
 min-height: 100px;
 background: radial-gradient(
   circle at center, rgba(var(--g2)) 40%, rgba(var(--g1)) 90%);
@@ -19,7 +15,7 @@ border-radius:5px;
 {
  min-height: 100px;
  margin-left: 35px;
- width: 380px;
+ width: 430px;
  background-color: rgba(244, 244, 244);
 mask: radial-gradient(30px,#0000 98%,#000) 10000% 10000%/99.5% 99.5%;
 }
@@ -27,7 +23,7 @@ mask: radial-gradient(30px,#0000 98%,#000) 10000% 10000%/99.5% 99.5%;
 .ws99-month
 {position: absolute;
 margin-top: 10px;
-margin-left: 245px;
+margin-left: 295px;
 font-family: "Alice", serif;
   font-weight: 100;
   font-style: normal;
@@ -46,7 +42,7 @@ margin-top: -10px;
 .ws99-in-top
 {
  background-color:rgba(244, 244, 244);
-width: 319px;
+width: 369px;
 height: 39px;
 margin-top: -39px;
 margin-left:65px;
@@ -56,7 +52,7 @@ border-bottom: 0px;}
 
 .ws99-body
 {min-height: 100px;
-width: 300px;
+width: 350px;
 padding: 50px;
 padding-top: 80px;
  font-family: "Urbanist", sans-serif;
